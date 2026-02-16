@@ -302,6 +302,14 @@ function updatePacmanImage() {
     else if (pacman.direction === 'L') pacman.image = pacmanLeftImage;
     else if (pacman.direction === 'R') pacman.image = pacmanRightImage;
 }
+// ===== MOBILE CONTROL FUNCTION =====
+function setDirection(dir) {
+    if (gameOver) return;
+
+    pacman.updateDirection(dir);
+    updatePacmanImage();
+}
+
 
 // ===== COLLISION =====
 function collision(a, b) {

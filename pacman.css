@@ -4,3 +4,14 @@ body {
 #board { 
     background-color: black                                                                           ;
 }                         
+.controls {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.controls button {
+    font-size: 24px;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+}
